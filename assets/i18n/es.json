@@ -4,6 +4,7 @@
     "GAMES": "Juegos",
     "ROADMAP": "Trayectoria",
     "ABOUT": "Sobre Nosotros",
+    "SERVICE": "Servicios",
     "PRIVACY": "Privacidad",
     "CONTACT": "Contacto",
     "NEWS": "Noticias"
@@ -14,11 +15,12 @@
     "QUICK_LINKS": "Enlaces Rápidos",
     "LOCATION": "Londres, Reino Unido",
     "TERMS": "Términos y Condiciones",
-    "LEGAL_NOTICE": "El logotipo y la marca 'Amphoteric Studio' son propiedad de Amphoteric Ltd. Prohibido su uso sin autorización. Código bajo"
+    "LEGAL_NOTICE": "El logotipo y la marca 'Amphoteric Studio' son propiedad de Amphoteric Ltd.; queda prohibido su uso sin autorización. Código fuente de la página web bajo"
   },
   "GAMES": {
     "TITLE": "Nuestros Juegos",
     "SUBTITLE": "Construyendo mundos. Creando sistemas. Haciendo jugables las ideas.",
+    "SHOWCASE_LEAD": "Tres juegos. Tres mundos diferentes. Cada uno construido en torno a su propia idea de juego.",
     "INTRO_1": "Amphoteric Studio es un estudio independiente de videojuegos y software.",
     "INTRO_2": "Desarrollamos nuestros propios mundos de juego, publicamos títulos en plataformas como Google Play y trabajamos con socios en proyectos interactivos.",
     "FOCUS_1": "Desarrollo de juegos e IPs propias",
@@ -26,6 +28,7 @@
     "FOCUS_3": "Desarrollo de software interactivo y aplicaciones",
     "PIPELINE_TITLE": "Pipeline de Desarrollo",
     "PIPELINE_TEXT": "Nuestra Pipeline actual muestra tres juegos en distintas fases de desarrollo.",
+    "WATCH_TRAILER": "Ver tráiler",
     "TABLE": {
       "GAME": "Juego",
       "GENRE": "Género",
@@ -38,41 +41,104 @@
       "PHASE_3_READY": "Fase 3 / Listo para mercado"
     },
     "CROM": {
+      "NAME": "CROM’S ESCAPE",
+      "HEADLINE": "El salto es automático. El desafío es tuyo.",
       "TAGLINE": "Una criatura alienígena. Un laboratorio secreto. Solo una salida.",
-      "DESC": "El pequeño allen Crom se estrelló en nuestro planeta y fue llevado a la peligrosa Área 151, en ella un científico loco le inyectó la sustancia J el cual hace que nuestro amigo verde salte sin parar. Ayuda a Crom a salir de su calabozo, encontrar su nave y escapar del Área 151 para volver a su planeta en esta divertida y retadora aventura 2d de plataformas, atraviesa diversos niveles, recolecta frutas, monetas, coleccionables y combustible estelar para completar esta travesía y lograr el escape de Crom."
+      "DESC": "Crom salta automáticamente. Domina sus movimientos, anticipa los obstáculos y encuentra la salida de la Zona 151.",
+      "BULLET_1": "Salto automático",
+      "BULLET_2": "Movimiento de precisión",
+      "BULLET_3": "Desafíos basados en la habilidad",
+      "BADGE": "Android · Lanzado en marzo de 2026",
+      "CTA": "Jugar en Google Play"
     },
     "VELO": {
+      "NAME": "VELO CROMATO",
+      "HEADLINE": "El mundo ha perdido sus colores. Devuélveselos.",
       "TAGLINE": "Cuando el mundo pierde sus colores, comienza la búsqueda de la luz.",
-      "DESC": "Cuando el mundo pierde sus colores, comienza la búsqueda de la luz. El universo brillaba gracias al Gran Prisma, la fuente de sabiduría, emoción y voluntad, hasta que una fuerza oscura corrompió ese equilibrio y dejó el mundo en tonos grises. La última guardiana de los colores emprende un viaje para recuperar las energías perdidas y devolver el color a un universo silencioso. Mediante máscaras cambiantes, los jugadores resuelven puzles, transforman el entorno, recogen fragmentos del prisma y restauran zona a zona."
+      "DESC": "Un juego de plataformas y puzles en el que unas máscaras cambiantes transforman el entorno. Usa sus poderes para resolver puzles, recuperar los colores perdidos y restaurar un mundo que ha quedado en silencio.",
+      "BULLET_1": "Máscaras que transforman tu entorno",
+      "BULLET_2": "Puzles ambientales",
+      "BULLET_3": "Un mundo esperando a ser restaurado",
+      "BADGE": "En desarrollo",
+      "CTA": "Descubrir el proyecto"
     },
     "LORY": {
+      "NAME": "LORYFORG",
+      "HEADLINE": "Rodea la fortaleza. O destrúyela.",
       "TAGLINE": "Estrategia, posicionamiento y cartas – en una arena de decisiones.",
-      "DESC": "Estrategia, posicionamiento y cartas — en una arena de decisiones. LoryForg combina estrategia por turnos y juego de cartas en un campo hexagonal donde dos jugadores intentan rodear o destruir la fortaleza enemiga. Sus cartas, facciones y sistemas tácticos forman parte de un universo más amplio y expansible."
+      "DESC": "Un juego de estrategia por turnos y cartas en el que dos jugadores compiten en un campo de batalla hexagonal. Elige tus tácticas, utiliza tus cartas y facciones, y encuentra el camino hacia la victoria.",
+      "BULLET_1": "Campo de batalla hexagonal",
+      "BULLET_2": "Dos caminos hacia la victoria",
+      "BULLET_3": "Cartas y facciones tácticas",
+      "BADGE": "Estrategia · Juego de cartas",
+      "CTA": "Descubrir el proyecto"
     }
   },
   "HOME": {
-    "STUDIO_TITLE": "Nuestro Estudio",
-    "STUDIO_DESC": "Amphoteric Game Studio es un pequeño equipo creativo de 4 personas, remoto, fundado en octubre de 2025 con sede en Londres. Desarrollamos nuestros propios videojuegos y creamos apps para clientes externos en todo el mundo.",
-    "WHAT_WE_DO": "Qué hacemos",
-    "SERVICES_SUB": "Unimos desarrollo, diseño y programación en un solo equipo.",
-    "SERVICE_1_TITLE": "Juegos Propios",
-    "SERVICE_1_TEXT": "Desde prototipos rápidos hasta proyectos completos con mundos originales.",
-    "SERVICE_2_TITLE": "Proyectos Externos",
-    "SERVICE_2_TEXT": "Pequeños juegos y apps con 'toque de juego' para empresas y organizaciones.",
-    "SERVICE_3_TITLE": "Software & Apps",
-    "SERVICE_3_TEXT": "Programación para PC, Android y Web, desde herramientas hasta apps completas.",
-    "IOS_NOTE": "Actualmente no desarrollamos para iOS por falta de hardware específico.",
-    "COLLAB_TITLE": "Colaboración y Desarrollo",
-    "COLLAB_TEXT_1": "Amphoteric LTD trabaja en proyectos para socios incluyendo títulos propios y prototipos a medida.",
-    "COLLAB_TEXT_2": "Ideales para proyectos medianos que requieren un equipo compacto, desarrollo rápido y dirección creativa nítida."
+    "HERO_KICKER": "ESTUDIO INDEPENDIENTE DE VIDEOJUEGOS · LONDRES",
+    "HERO_HEADLINE": "Juegos que te hacen replantearte cómo juegas.",
+    "HERO_LEAD": "Creamos videojuegos independientes que desafían las formas habituales de jugar mediante mecánicas bien pensadas y mundos distintivos.",
+    "HERO_PILLARS": "Cuatro fundadores. Tres disciplinas. Una ambición compartida: convertir ideas originales en experiencias jugables a través del diseño de videojuegos, la programación y el arte visual.",
+    "CTA_GAMES": "Explora nuestros juegos",
+    "CTA_WORK": "Trabaja con nosotros"
   },
   "ABOUT": {
     "TITLE": "Sobre Nosotros",
-    "SUBTITLE": "Cuatro desarrolladores. Tres países. Un universo compartido.",
-    "INTRO_1": "Amphoteric Studio es un estudio independiente de juegos y software con sede en el Reino Unido.",
-    "INTRO_2": "Nuestro equipo trabaja a través de varios países: una parte en Venezuela y otra en Europa. A pesar de la distancia, desarrollamos juegos juntos – desde la primera idea hasta el lanzamiento.",
-    "INTRO_3": "Equipos pequeños. Ideas claras. Experimentos jugables.",
+    "SUBTITLE": "Equipo pequeño. Perspectivas diferentes. Una ambición compartida.",
+    "INTRO_1": "Fundado en Londres en octubre de 2025, Amphoteric Studio reúne a cuatro fundadores con experiencia en desarrollo de videojuegos desde 2019. Trabajamos a distancia desde Europa y Sudamérica, combinando programación, diseño de videojuegos, escritura y desarrollo visual.",
+    "INTRO_2": "Nuestro nombre procede del anfoterismo, una propiedad química que permite que una sustancia se comporte de manera diferente según su entorno. Refleja nuestra convicción de que la adaptabilidad y las distintas perspectivas son esenciales para la innovación.",
+    "INTRO_3": "Creamos nuestros propios juegos y aceptamos proyectos externos seleccionados, combinando ambición creativa con el objetivo de construir un estudio independiente sostenible.",
+
+    "CAPABILITIES": {
+      "HEADLINE": "De una idea creativa a un producto funcional.",
+      "LEAD_1": "Además de nuestros propios juegos, aceptamos proyectos seleccionados que combinan desarrollo creativo y ejecución técnica.",
+      "LEAD_2": "Desde los primeros conceptos hasta productos funcionales, combinamos diseño de videojuegos, desarrollo visual y programación para convertir ideas en experiencias interactivas y soluciones digitales prácticas.",
+      "CLOSING_NOTE": "Valoramos los objetivos claros, los alcances realistas y la comunicación abierta. Cada proyecto comienza por entender qué hay que construir y si somos el equipo adecuado para hacerlo.",
+      "CTA_TITLE": "¿Tienes un proyecto en mente? Hablemos.",
+      "CTA_DECK": "Ver press kit y dossier de servicios",
+      "ITEM_1": {
+        "TITLE": "DESARROLLO DE VIDEOJUEGOS",
+        "SUB": "De los conceptos a las experiencias jugables.",
+        "DESC": "Conceptos de videojuegos, mecánicas de juego, desarrollo de juegos 2D y prototipos: desde la primera idea hasta un resultado jugable."
+      },
+      "ITEM_2": {
+        "TITLE": "ARTE 2D Y DISEÑO DE INTERFACES",
+        "SUB": "Imágenes con una identidad propia.",
+        "DESC": "Diseño de personajes, entornos, sprites, recursos visuales e interfaces de usuario para juegos y productos digitales."
+      },
+      "ITEM_3": {
+        "TITLE": "PROGRAMACIÓN DE JUEGOS Y SOFTWARE",
+        "SUB": "Ideas que cobran vida mediante el código.",
+        "DESC": "Sistemas de juego, funciones interactivas y software a medida para PC, Android y la Web."
+      },
+      "ITEM_4": {
+        "TITLE": "PROTOTIPADO Y DESARROLLO CREATIVO",
+        "SUB": "Explora posibilidades antes de comprometerte con la producción.",
+        "DESC": "Convertimos ideas iniciales en prototipos tangibles, exploramos conceptos de juego y probamos distintos enfoques para definir una dirección clara para el desarrollo posterior."
+      }
+    },
+
+    "MVV": {
+      "SECTION_TITLE": "Misión, Visión y Valores",
+      "MISSION_TITLE": "MISIÓN",
+      "MISSION_SUB": "Crear juegos que ofrezcan a los jugadores algo que merezca la pena descubrir.",
+      "MISSION_DESC": "Desarrollamos juegos con mecánicas e ideas bien pensadas que invitan a los jugadores a explorar, experimentar y dominar nuevas experiencias.",
+      "VISION_TITLE": "VISIÓN",
+      "VISION_SUB": "Construir un estudio independiente con libertad para crear.",
+      "VISION_DESC": "Nuestro objetivo es construir un estudio sostenible en el que nuestros propios juegos sigan ocupando un lugar central. Un estudio con las capacidades y la independencia necesarias para desarrollar nuevas ideas creativas y seguir haciéndolas realidad.",
+      "VALUES_TITLE": "VALORES",
+      "VAL_1_TITLE": "Originalidad",
+      "VAL_1_DESC": "Cuestionamos las ideas habituales y buscamos nuevas formas de crear experiencias significativas.",
+      "VAL_2_TITLE": "Experiencia del jugador",
+      "VAL_2_DESC": "Queremos que cada juego ofrezca algo que merezca la pena explorar, comprender y dominar.",
+      "VAL_3_TITLE": "Responsabilidad",
+      "VAL_3_DESC": "Asumimos la responsabilidad de nuestro trabajo, respetamos los compromisos y comunicamos los problemas con antelación.",
+      "VAL_4_TITLE": "Sostenibilidad",
+      "VAL_4_DESC": "Equilibramos la ambición creativa con la realidad económica para construir un estudio que pueda seguir creando a largo plazo."
+    },
+
     "THE_TEAM": "El Equipo",
+    "TEAM_SUBTITLE": "Cuatro fundadores. Experiencia complementaria. Responsabilidad compartida.",
     "STUDIO_DATA_TITLE": "Datos del Estudio",
     "CONTACT_TITLE": "Contacto",
     "COMPANY_LABEL": "Empresa",
@@ -85,24 +151,32 @@
     "MODEL_LABEL": "Modelo",
     "MODEL_VALUE": "100% Remoto",
     "ORIGIN_LABEL": "Origen",
-    "ORIGIN_VALUE": "Italia & Venezuela",
+    "ORIGIN_VALUE": "Europa & Sudamérica",
     "TEAM": {
       "JUAN": {
-        "SPECIALTY": "Sistemas de gameplay, física y herramientas",
-        "BIO": "Juan es nuestra cabeza técnica. Trabaja principalmente con LibGDX y Godot. Con su formación en física y experiencia en Fullstack, asegura que nuestros juegos funcionen estables en móviles y PC."
+        "ROLE": "Programador principal",
+        "SPECIALTY": "Sistemas de juego · Física · Herramientas",
+        "BIO": "Juan dirige el desarrollo técnico del estudio y trabaja principalmente con LibGDX y Godot. Con formación en física y desarrollo full-stack, se centra en los sistemas de juego, la física y las bases técnicas de nuestros proyectos."
       },
       "FERNANDO": {
-        "SPECIALTY": "Personajes, mundos e identidad visual",
-        "BIO": "Fernando diseña toda la apariencia visual, desde personajes hasta UI. Su estilo combina inspiración retro con efectos visuales modernos. Trabaja en el equipo desde 2020."
+        "ROLE": "Director de arte e ilustrador 2D",
+        "SPECIALTY": "Personajes · Entornos · Identidad visual",
+        "BIO": "Fernando define la dirección visual de nuestros proyectos y crea personajes, entornos, interfaces y recursos visuales. Su trabajo combina influencias retro con enfoques visuales contemporáneos."
       },
       "EZEQUIEL": {
-        "SPECIALTY": "Historia, diseño de niveles y mecánicas",
-        "BIO": "El cerebro creativo. Aporta una mirada analítica a los sistemas. Su pasión por la ciencia ficción moldea las historias y los desafíos reales de nuestros proyectos."
+        "ROLE": "Diseñador de videojuegos y escritor creativo",
+        "SPECIALTY": "Sistemas de juego · Diseño de niveles · Narrativa",
+        "BIO": "Ezequiel trabaja en conceptos de juego, mecánicas, diseño de niveles y narrativa. Su enfoque analítico de los sistemas de juego y su interés por la ciencia ficción influyen en los desafíos y mundos de nuestros proyectos."
       },
       "ARMIN": {
-        "SPECIALTY": "Estrategia, organización y networking",
-        "BIO": "Estudió marketing en Italia y Francia. Coordina la organización y asociaciones internacionales. Su multilingüismo conecta diferentes mercados y comunidades globalmente."
+        "ROLE": "Director general · Marketing · RR. HH.",
+        "SPECIALTY": "Estrategia · Organización · Colaboraciones",
+        "BIO": "Armin coordina la organización del estudio, el marketing, los recursos humanos y las relaciones externas. Su experiencia internacional y su trayectoria multilingüe apoyan la comunicación y el desarrollo del negocio."
       }
+    },
+    "EXPLORE_CTA": {
+      "TITLE": "¿Tienes una idea que merece la pena explorar?",
+      "DESC": "Tanto si has llegado hasta aquí por nuestros juegos, buscas un socio creativo o tienes un proyecto que te gustaría comentar, nos encantará saber de ti."
     }
   },
   "ROADMAP": {
